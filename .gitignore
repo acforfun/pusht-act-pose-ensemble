@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.safetensors
+*.part
+*.hdf5
+weights/
+deps/
+runs/
+data/
+.venv/

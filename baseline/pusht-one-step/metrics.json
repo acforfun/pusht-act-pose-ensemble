@@ -1,0 +1,110 @@
+{
+  "task": "pusht",
+  "policy": "baseline/project/runs/pusht-act/checkpoints/036000",
+  "num_episodes": 10,
+  "success_rate": 0.0,
+  "mean_max_coverage": 0.12905537680145382,
+  "mean_final_coverage": 0.12596417189374512,
+  "mean_steps": 300.0,
+  "seconds": 32.14,
+  "policy_type": "act",
+  "image_size": [
+    96,
+    96
+  ],
+  "n_action_steps": 1,
+  "temporal_ensemble_coeff": null,
+  "seed_set": "test",
+  "episodes": [
+    {
+      "seed": 2000,
+      "steps": 300,
+      "success": false,
+      "truncated": true,
+      "return": 15.205599015242301,
+      "max_coverage": 0.048151063548267314,
+      "final_coverage": 0.048151063548267314
+    },
+    {
+      "seed": 2001,
+      "steps": 300,
+      "success": false,
+      "truncated": true,
+      "return": 0.0,
+      "max_coverage": 0.0,
+      "final_coverage": 0.0
+    },
+    {
+      "seed": 2002,
+      "steps": 300,
+      "success": false,
+      "truncated": true,
+      "return": 0.0,
+      "max_coverage": 0.0,
+      "final_coverage": 0.0
+    },
+    {
+      "seed": 2003,
+      "steps": 300,
+      "success": false,
+      "truncated": true,
+      "return": 0.0,
+      "max_coverage": 0.0,
+      "final_coverage": 0.0
+    },
+    {
+      "seed": 2004,
+      "steps": 300,
+      "success": false,
+      "truncated": true,
+      "return": 83.15006885591183,
+      "max_coverage": 0.2633085513770548,
+      "final_coverage": 0.2633085513770548
+    },
+    {
+      "seed": 2005,
+      "steps": 300,
+      "success": false,
+      "truncated": true,
+      "return": 115.26798581356677,
+      "max_coverage": 0.3650152884096308,
+      "final_coverage": 0.3650152884096308
+    },
+    {
+      "seed": 2006,
+      "steps": 300,
+      "success": false,
+      "truncated": true,
+      "return": 74.95887139811359,
+      "max_coverage": 0.27499896993300743,
+      "final_coverage": 0.25287439535756134
+    },
+    {
+      "seed": 2007,
+      "steps": 300,
+      "success": false,
+      "truncated": true,
+      "return": 0.0,
+      "max_coverage": 0.0,
+      "final_coverage": 0.0
+    },
+    {
+      "seed": 2008,
+      "steps": 300,
+      "success": false,
+      "truncated": true,
+      "return": 28.950838295848822,
+      "max_coverage": 0.0917963117993968,
+      "final_coverage": 0.0917963117993968
+    },
+    {
+      "seed": 2009,
+      "steps": 300,
+      "success": false,
+      "truncated": true,
+      "return": 73.73143750162846,
+      "max_coverage": 0.24728358294718114,
+      "final_coverage": 0.23849610844554012
+    }
+  ]
+}

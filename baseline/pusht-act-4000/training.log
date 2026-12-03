@@ -1,0 +1,63 @@
+<environment>:5: UserWarning: The video decoding and encoding capabilities of torchvision are deprecated from version 0.22 and will be removed in version 0.24. We recommend that you migrate to TorchCodec, where we'll consolidate the future decoding/encoding capabilities of PyTorch: https://github.com/pytorch/torchcodec
+  warnings.warn(
+Cached 23034 RGB frames from file-000.mp4
+Verified 48 decoded samples against LeRobot PyAV, pixel for pixel
+[Train ACT-Improved] params=21.86M | recipe={"method": "act_improved", "splits": "baseline/project/data/pusht-split", "image_size": 224, "imagenet_visual_norm": true, "chunk_size": 16, "n_action_steps": 1, "temporal_ensemble_coeff": 0.01, "dim_model": 256, "dim_feedforward": 1024, "n_encoder_layers": 4, "n_decoder_layers": 4, "dropout": 0.2, "kl_weight": 1.0, "batch_size": 32, "lr": 5e-05, "lr_backbone": 1e-05, "steps": 4000, "seed": 42}
+[ACT step   200/4000] loss=2.5377 lr=2.51e-05 (5.2 steps/s)
+[ACT step   400/4000] loss=0.7607 lr=5.00e-05 (5.3 steps/s)
+[ACT step   600/4000] loss=0.5324 lr=4.97e-05 (5.3 steps/s)
+[ACT step   800/4000] loss=0.4059 lr=4.86e-05 (5.1 steps/s)
+[ACT step  1000/4000] loss=0.3311 lr=4.70e-05 (5.1 steps/s)
+[ACT step  1200/4000] loss=0.2885 lr=4.47e-05 (4.9 steps/s)
+[ACT step  1400/4000] loss=0.2591 lr=4.20e-05 (5.2 steps/s)
+[ACT step  1600/4000] loss=0.2380 lr=3.87e-05 (5.2 steps/s)
+[ACT step  1800/4000] loss=0.2256 lr=3.52e-05 (5.2 steps/s)
+[ACT step  2000/4000] loss=0.2139 lr=3.14e-05 (5.2 steps/s)
+[ACT step  2200/4000] loss=0.2026 lr=2.75e-05 (5.2 steps/s)
+[ACT step  2400/4000] loss=0.1957 lr=2.36e-05 (5.2 steps/s)
+[ACT step  2600/4000] loss=0.1904 lr=1.98e-05 (5.2 steps/s)
+[ACT step  2800/4000] loss=0.1845 lr=1.63e-05 (5.2 steps/s)
+[ACT step  3000/4000] loss=0.1793 lr=1.30e-05 (5.1 steps/s)
+[ACT step  3200/4000] loss=0.1771 lr=1.03e-05 (5.2 steps/s)
+[ACT step  3400/4000] loss=0.1730 lr=8.01e-06 (5.2 steps/s)
+[ACT step  3600/4000] loss=0.1722 lr=6.36e-06 (5.3 steps/s)
+[ACT step  3800/4000] loss=0.1679 lr=5.34e-06 (5.3 steps/s)
+[ACT step  4000/4000] loss=0.1674 lr=5.00e-06 (5.2 steps/s)
+<environment>:25: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import resource_stream, resource_exists
+  seed=1000 succ=False steps=300 max_cov= 16.7% final_cov= 15.7%
+  seed=1001 succ=False steps=300 max_cov= 62.5% final_cov= 62.5%
+  seed=1002 succ=False steps=300 max_cov= 25.7% final_cov= 25.7%
+  seed=1003 succ=False steps=300 max_cov= 75.6% final_cov= 75.6%
+  seed=1004 succ=False steps=300 max_cov= 11.8% final_cov= 11.8%
+  seed=1005 succ=False steps=300 max_cov=  0.0% final_cov=  0.0%
+  seed=1006 succ=False steps=300 max_cov= 15.4% final_cov=  0.0%
+  seed=1007 succ=False steps=300 max_cov= 58.2% final_cov= 41.7%
+  seed=1008 succ=False steps=300 max_cov= 52.1% final_cov=  0.0%
+  seed=1009 succ=False steps=300 max_cov= 38.1% final_cov=  0.0%
+  seed=1010 succ=False steps=300 max_cov=  8.0% final_cov=  8.0%
+  seed=1011 succ=False steps=300 max_cov= 93.5% final_cov= 86.4%
+  seed=1012 succ=False steps=300 max_cov=  0.0% final_cov=  0.0%
+  seed=1013 succ=False steps=300 max_cov=  0.0% final_cov=  0.0%
+  seed=1014 succ=False steps=300 max_cov= 32.8% final_cov=  0.0%
+  seed=1015 succ=False steps=300 max_cov= 34.5% final_cov= 34.5%
+  seed=1016 succ=False steps=300 max_cov= 21.3% final_cov= 19.3%
+  seed=1017 succ=False steps=300 max_cov= 70.5% final_cov= 70.5%
+  seed=1018 succ=False steps=300 max_cov= 73.7% final_cov= 73.7%
+  seed=1019 succ=False steps=300 max_cov=  6.9% final_cov=  6.9%
+[Eval Summary] act_improved_step4000 | n=20 | success_rate=0.0% | mean_max_cov=34.9% | mean_final_cov=26.6% | 85.0s
+  >>> New BEST at step 4000: val_sr=0.0%, val_max_cov=34.9%
+[Train ACT-Improved Done] best_step=4000, best_val=(0.0, 0.34856272241719477)
+[Final Test] Loading best checkpoint (ACT 4,000-step checkpoint) on 10 test seeds...
+Loading weights from local directory
+  seed=2000 succ=False steps=300 max_cov=  4.7% final_cov=  4.7%
+  seed=2001 succ=False steps=300 max_cov= 78.2% final_cov= 78.2%
+  seed=2002 succ=False steps=300 max_cov=  5.0% final_cov=  5.0%
+  seed=2003 succ=False steps=300 max_cov= 16.4% final_cov= 16.4%
+  seed=2004 succ=False steps=300 max_cov= 64.4% final_cov= 64.4%
+  seed=2005 succ=False steps=300 max_cov= 47.3% final_cov= 47.3%
+  seed=2006 succ=False steps=300 max_cov= 39.2% final_cov= 36.1%
+  seed=2007 succ=False steps=300 max_cov= 63.2% final_cov=  5.9%
+  seed=2008 succ=False steps=300 max_cov= 80.5% final_cov= 27.7%
+  seed=2009 succ=False steps=300 max_cov= 86.5% final_cov= 46.6%
+[Eval Summary] see metrics.json

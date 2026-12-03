@@ -1,0 +1,9 @@
+{
+  "temporal_ensemble_coeff": 0.1,
+  "n_action_steps": 1,
+  "chunk_size": 10,
+  "checkpoint": "act-visual-pose/models/pose_act",
+  "device": "cuda",
+  "batch_size": 10,
+  "state_dims": 7
+}

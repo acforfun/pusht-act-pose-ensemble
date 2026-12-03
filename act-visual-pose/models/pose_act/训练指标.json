@@ -1,0 +1,56 @@
+{
+  "group": "pose_act",
+  "steps": 2400,
+  "initial_offline_mae": 20.82123158803044,
+  "final_offline_mae": 21.675075686982574,
+  "training_history": [
+    {
+      "step": 200,
+      "mean_training_loss": 0.07641484389081597
+    },
+    {
+      "step": 400,
+      "mean_training_loss": 0.07292434813454747
+    },
+    {
+      "step": 600,
+      "mean_training_loss": 0.07149683838710189
+    },
+    {
+      "step": 800,
+      "mean_training_loss": 0.07215891487896442
+    },
+    {
+      "step": 1000,
+      "mean_training_loss": 0.0697376493178308
+    },
+    {
+      "step": 1200,
+      "mean_training_loss": 0.07061692554503679
+    },
+    {
+      "step": 1400,
+      "mean_training_loss": 0.07047170808538794
+    },
+    {
+      "step": 1600,
+      "mean_training_loss": 0.06831057753413916
+    },
+    {
+      "step": 1800,
+      "mean_training_loss": 0.06759526945650578
+    },
+    {
+      "step": 2000,
+      "mean_training_loss": 0.06766945526003837
+    },
+    {
+      "step": 2200,
+      "mean_training_loss": 0.06660149715840817
+    },
+    {
+      "step": 2400,
+      "mean_training_loss": 0.0670060451887548
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "frames": 200,
+  "detected": 200,
+  "median_center_error_px": 0.41370417867789966,
+  "p95_center_error_px": 0.6877035315247195,
+  "median_angle_error_deg": 1.2217249727866277,
+  "p95_angle_error_deg": 2.8573065422871453
+}

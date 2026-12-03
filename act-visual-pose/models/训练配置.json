@@ -1,0 +1,18 @@
+{
+  "checkpoint": "baseline/project/runs/pusht-act/checkpoints/036000",
+  "splits": "baseline/project/data/pusht-split",
+  "steps": 2400,
+  "batch_size": 32,
+  "seed": 42,
+  "lr": 1e-05,
+  "state_projection_lr": 5e-05,
+  "chunk_size": 10,
+  "temporal_ensemble_coeff": 0.02,
+  "appended_state_features": [
+    "goal_dx",
+    "goal_dy",
+    "angle_sin",
+    "angle_cos",
+    "pose_visible"
+  ]
+}

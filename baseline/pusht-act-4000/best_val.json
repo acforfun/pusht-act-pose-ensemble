@@ -1,0 +1,7 @@
+{
+  "step": 4000,
+  "elapsed_sec": 856.2,
+  "val_success_rate": 0.0,
+  "val_mean_max_coverage": 0.34856272241719477,
+  "val_mean_final_coverage": 0.2661611060745812
+}

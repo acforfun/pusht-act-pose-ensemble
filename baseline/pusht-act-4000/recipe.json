@@ -1,0 +1,20 @@
+{
+  "method": "act_improved",
+  "splits": "baseline/project/data/pusht-split",
+  "image_size": 224,
+  "imagenet_visual_norm": true,
+  "chunk_size": 16,
+  "n_action_steps": 1,
+  "temporal_ensemble_coeff": 0.01,
+  "dim_model": 256,
+  "dim_feedforward": 1024,
+  "n_encoder_layers": 4,
+  "n_decoder_layers": 4,
+  "dropout": 0.2,
+  "kl_weight": 1.0,
+  "batch_size": 32,
+  "lr": 5e-05,
+  "lr_backbone": 1e-05,
+  "steps": 4000,
+  "seed": 42
+}

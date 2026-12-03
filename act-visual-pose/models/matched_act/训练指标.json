@@ -1,0 +1,56 @@
+{
+  "group": "matched_act",
+  "steps": 2400,
+  "initial_offline_mae": 20.821231917230566,
+  "final_offline_mae": 21.35161106670137,
+  "training_history": [
+    {
+      "step": 200,
+      "mean_training_loss": 0.07646954802796245
+    },
+    {
+      "step": 400,
+      "mean_training_loss": 0.072779750097543
+    },
+    {
+      "step": 600,
+      "mean_training_loss": 0.07167504135519266
+    },
+    {
+      "step": 800,
+      "mean_training_loss": 0.07212381862103939
+    },
+    {
+      "step": 1000,
+      "mean_training_loss": 0.0697795444726944
+    },
+    {
+      "step": 1200,
+      "mean_training_loss": 0.07038317736238241
+    },
+    {
+      "step": 1400,
+      "mean_training_loss": 0.07041270967572927
+    },
+    {
+      "step": 1600,
+      "mean_training_loss": 0.06839883467182517
+    },
+    {
+      "step": 1800,
+      "mean_training_loss": 0.06782331535592676
+    },
+    {
+      "step": 2000,
+      "mean_training_loss": 0.0679027889110148
+    },
+    {
+      "step": 2200,
+      "mean_training_loss": 0.0664589955098927
+    },
+    {
+      "step": 2400,
+      "mean_training_loss": 0.06731927312910557
+    }
+  ]
+}

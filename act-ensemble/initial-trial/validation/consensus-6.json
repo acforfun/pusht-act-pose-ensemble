@@ -1,0 +1,196 @@
+{
+  "method": "consensus-6",
+  "checkpoint": "baseline/project/runs/pusht-act/checkpoints/036000",
+  "batch_size": 10,
+  "setting": {
+    "coefficient": 0.01,
+    "window": 6,
+    "consensus": true
+  },
+  "episodes": [
+    {
+      "seed": 1000,
+      "steps": 300,
+      "success": false,
+      "truncated": true,
+      "return": 4.848490676246891,
+      "max_coverage": 0.015353553808115202,
+      "final_coverage": 0.015353553808115202
+    },
+    {
+      "seed": 1001,
+      "steps": 300,
+      "success": false,
+      "truncated": true,
+      "return": 0.0,
+      "max_coverage": 0.0,
+      "final_coverage": 0.0
+    },
+    {
+      "seed": 1002,
+      "steps": 300,
+      "success": false,
+      "truncated": true,
+      "return": 26.34597392642368,
+      "max_coverage": 0.08554468856603213,
+      "final_coverage": 0.08554468856603213
+    },
+    {
+      "seed": 1003,
+      "steps": 300,
+      "success": false,
+      "truncated": true,
+      "return": 31.835643150820726,
+      "max_coverage": 0.1008128699775995,
+      "final_coverage": 0.1008128699775995
+    },
+    {
+      "seed": 1004,
+      "steps": 300,
+      "success": false,
+      "truncated": true,
+      "return": 52.50540615896073,
+      "max_coverage": 0.22530274537903264,
+      "final_coverage": 0.20295593351583613
+    },
+    {
+      "seed": 1005,
+      "steps": 300,
+      "success": false,
+      "truncated": true,
+      "return": 0.0,
+      "max_coverage": 0.0,
+      "final_coverage": 0.0
+    },
+    {
+      "seed": 1006,
+      "steps": 300,
+      "success": false,
+      "truncated": true,
+      "return": 45.077113052243206,
+      "max_coverage": 0.14511173337801217,
+      "final_coverage": 0.14500681223247566
+    },
+    {
+      "seed": 1007,
+      "steps": 300,
+      "success": false,
+      "truncated": true,
+      "return": 128.75159466249875,
+      "max_coverage": 0.7676637366314514,
+      "final_coverage": 0.7676637366314514
+    },
+    {
+      "seed": 1008,
+      "steps": 300,
+      "success": false,
+      "truncated": true,
+      "return": 18.425522765766708,
+      "max_coverage": 0.06699117387663411,
+      "final_coverage": 0.06699117387663411
+    },
+    {
+      "seed": 1009,
+      "steps": 300,
+      "success": false,
+      "truncated": true,
+      "return": 86.99113245630488,
+      "max_coverage": 0.2955967601915219,
+      "final_coverage": 0.2955967601915219
+    },
+    {
+      "seed": 1010,
+      "steps": 300,
+      "success": false,
+      "truncated": true,
+      "return": 25.15704382373167,
+      "max_coverage": 0.07966397210848408,
+      "final_coverage": 0.07966397210848408
+    },
+    {
+      "seed": 1011,
+      "steps": 300,
+      "success": false,
+      "truncated": true,
+      "return": 58.668201640786386,
+      "max_coverage": 0.20774610981727182,
+      "final_coverage": 0.20774610981727182
+    },
+    {
+      "seed": 1012,
+      "steps": 300,
+      "success": false,
+      "truncated": true,
+      "return": 0.0,
+      "max_coverage": 0.0,
+      "final_coverage": 0.0
+    },
+    {
+      "seed": 1013,
+      "steps": 300,
+      "success": false,
+      "truncated": true,
+      "return": 0.0,
+      "max_coverage": 0.0,
+      "final_coverage": 0.0
+    },
+    {
+      "seed": 1014,
+      "steps": 300,
+      "success": false,
+      "truncated": true,
+      "return": 163.6414801870069,
+      "max_coverage": 0.7698295241419124,
+      "final_coverage": 0.7698295241419124
+    },
+    {
+      "seed": 1015,
+      "steps": 300,
+      "success": false,
+      "truncated": true,
+      "return": 153.67023057210878,
+      "max_coverage": 0.7714098856465482,
+      "final_coverage": 0.7714098856465482
+    },
+    {
+      "seed": 1016,
+      "steps": 300,
+      "success": false,
+      "truncated": true,
+      "return": 3.3862924540209254,
+      "max_coverage": 0.012038016639270684,
+      "final_coverage": 0.012038016639270684
+    },
+    {
+      "seed": 1017,
+      "steps": 300,
+      "success": false,
+      "truncated": true,
+      "return": 104.19542040865586,
+      "max_coverage": 0.47777647827083947,
+      "final_coverage": 0.41110191275831903
+    },
+    {
+      "seed": 1018,
+      "steps": 300,
+      "success": false,
+      "truncated": true,
+      "return": 40.113173415098814,
+      "max_coverage": 0.37586540096181303,
+      "final_coverage": 0.16037866072755805
+    },
+    {
+      "seed": 1019,
+      "steps": 300,
+      "success": false,
+      "truncated": true,
+      "return": 16.22811570112052,
+      "max_coverage": 0.06071611284411761,
+      "final_coverage": 0.06071611284411761
+    }
+  ],
+  "success_rate": 0.0,
+  "mean_max_coverage": 0.22287113811193282,
+  "mean_final_coverage": 0.20764048617415737,
+  "seconds": 16.93
+}

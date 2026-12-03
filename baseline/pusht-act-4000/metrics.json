@@ -1,0 +1,107 @@
+{
+  "task": "pusht",
+  "policy": "best",
+  "num_episodes": 10,
+  "success_rate": 0.0,
+  "mean_max_coverage": 0.48532753326988776,
+  "mean_final_coverage": 0.3322678243088519,
+  "mean_steps": 300.0,
+  "seconds": 42.32,
+  "best_step": 4000,
+  "method": "act_improved",
+  "episodes": [
+    {
+      "seed": 2000,
+      "steps": 300,
+      "success": false,
+      "truncated": true,
+      "return": 14.951565815394716,
+      "max_coverage": 0.047346625082083066,
+      "final_coverage": 0.047346625082083066,
+      "video": "failure_2000.mp4"
+    },
+    {
+      "seed": 2001,
+      "steps": 300,
+      "success": false,
+      "truncated": true,
+      "return": 118.60329220216695,
+      "max_coverage": 0.781782206344893,
+      "final_coverage": 0.781782206344893,
+      "video": "failure_2001.mp4"
+    },
+    {
+      "seed": 2002,
+      "steps": 300,
+      "success": false,
+      "truncated": true,
+      "return": 9.256265890547997,
+      "max_coverage": 0.049690794377045724,
+      "final_coverage": 0.049690794377045724,
+      "video": "failure_2002.mp4"
+    },
+    {
+      "seed": 2003,
+      "steps": 300,
+      "success": false,
+      "truncated": true,
+      "return": 26.300815595670834,
+      "max_coverage": 0.16383757213008385,
+      "final_coverage": 0.16383757213008385
+    },
+    {
+      "seed": 2004,
+      "steps": 300,
+      "success": false,
+      "truncated": true,
+      "return": 174.24950740614076,
+      "max_coverage": 0.6441226928045519,
+      "final_coverage": 0.6441226928045519
+    },
+    {
+      "seed": 2005,
+      "steps": 300,
+      "success": false,
+      "truncated": true,
+      "return": 141.1379962629177,
+      "max_coverage": 0.4728998569951477,
+      "final_coverage": 0.4728998569951477
+    },
+    {
+      "seed": 2006,
+      "steps": 300,
+      "success": false,
+      "truncated": true,
+      "return": 108.49330054820278,
+      "max_coverage": 0.39174707501169975,
+      "final_coverage": 0.361304712558276
+    },
+    {
+      "seed": 2007,
+      "steps": 300,
+      "success": false,
+      "truncated": true,
+      "return": 46.63660077552829,
+      "max_coverage": 0.6323674732347876,
+      "final_coverage": 0.0587233049204302
+    },
+    {
+      "seed": 2008,
+      "steps": 300,
+      "success": false,
+      "truncated": true,
+      "return": 132.88331911897146,
+      "max_coverage": 0.804554406727042,
+      "final_coverage": 0.27735939601587356
+    },
+    {
+      "seed": 2009,
+      "steps": 300,
+      "success": false,
+      "truncated": true,
+      "return": 163.43040597866386,
+      "max_coverage": 0.8649266299915432,
+      "final_coverage": 0.46561108186013356
+    }
+  ]
+}
